@@ -16,7 +16,7 @@ Language-model agents propose experiments that identify the noise mechanism of a
 
 ## Data
 
-The data are deposited on Zenodo (the DOI will be added here). Unpack `quantumagentlab-data.zip` in this folder: it creates `results/`, which the programs read and write.
+The data are on Zenodo: [10.5281/zenodo.25698005](https://doi.org/10.5281/zenodo.25698005). Unpack `quantumagentlab-data.zip` in this folder: it creates `results/`, which the programs read and write.
 
 ## Installation
 
@@ -67,7 +67,7 @@ Code: MIT. Data: CC BY 4.0.
 
 ## Citation
 
-See `CITATION.cff`. Until the article is published, please cite the data: Valencia Niño, C.H. *Data of QuantumAgentLab*, version 1.0.0; Zenodo, 2026.
+See `CITATION.cff`. Until the article is published, please cite the data: Valencia Niño, C.H. *Data of QuantumAgentLab*, version 1.0.0; Zenodo, 2026. https://doi.org/10.5281/zenodo.25698005
 
 ## Author
 
