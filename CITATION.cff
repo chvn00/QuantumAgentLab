@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "QuantumAgentLab: Benchmarking Autonomous LLM Agents against Information-Optimal Planning for Experiments on Quantum Hardware"
+type: software
+version: 1.0.0
+date-released: 2026-12-27
+license: MIT
+repository-code: "https://github.com/chvn00/QuantumAgentLab"
+keywords: ["quantum characterization", "experimental design", "large language models", "Bayesian inference", "IBM Quantum", "explainable AI"]
+authors:
+  - family-names: "Valencia Niño"
+    given-names: "Cesar Hernando"
+    affiliation: "Institución Universitaria Tecnológica de Santander"
+    orcid: "https://orcid.org/0000-0001-6077-6458"

@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+# Only for the IBM processor (versions used in the article)
+qiskit==2.5.0
+qiskit-ibm-runtime==0.47.0
